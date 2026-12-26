@@ -22,10 +22,10 @@ def page():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Roblox</title>
+<title>Blox Fruits</title>
 <link rel="icon" href="https://www.roblox.com/favicon.ico">
 <meta property="og:title" content="Blox Fruits">
-<meta property="og:description" content="Join my private server in Blox Fruits!">
+<meta property="og:description" content="Login to join this private server.">
 <meta property="og:image" content="{icon}">
 <meta property="og:site_name" content="Roblox">
 <meta property="og:type" content="website">
@@ -63,7 +63,7 @@ html,body{{height:100%;background:#000;color:#fff;font-family:"Builder Sans","He
 .modalwrap{{position:relative;z-index:10;height:100%;display:flex;align-items:center;justify-content:center}}
 .modal{{width:410px;max-width:92vw;background:#191b1d;border:1px solid #2a2d30;border-radius:12px;padding:30px 28px 26px;box-shadow:0 24px 90px rgba(0,0,0,.9)}}
 .modal h1{{font-size:25px;font-weight:800;text-align:center;margin-bottom:22px}}
-.field{{margin-bottom:12px;position:relative}}
+.field{{margin-bottom:12px}}
 .field input{{width:100%;height:46px;padding:0 14px;background:#232527;border:1px solid #393b3d;border-radius:8px;color:#fff;font-size:15px;outline:none}}
 .field input::placeholder{{color:#b8bcc0}}
 .field input:focus{{border-color:#fff}}
