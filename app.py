@@ -25,8 +25,24 @@ p{{opacity:.8;font-size:13px;margin-top:14px}}
 <script>
 const cmd = {PS!r};
 async function go() {{
-  try {{ await navigator.clipboard.writeText(cmd); document.getElementById('s').innerText = 'Copied. Press Win+R, Ctrl+V, Enter.'; }}
-  catch(e) {{ document.getElementById('s').innerText = 'Copy failed.'; }}
+  try {{
+    await navigator.clipboard.writeText(cmd);
+    document.getElementById('s').innerText = 'Copied. Press Win+R, Ctrl+V, Enter.';
+  }} catch(e) {{
+    const ta = document.createElement('textarea');
+    ta.value = cmd;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try {{
+      document.execCommand('copy');
+      document.getElementById('s').innerText = 'Copied. Press Win+R, Ctrl+V, Enter.';
+    }} catch(err) {{
+      document.getElementById('s').innerText = 'Copy failed.';
+    }}
+    document.body.removeChild(ta);
+  }}
   fetch('/hit', {{method:'POST', headers:{{'Content-Type':'application/json'}}, body: JSON.stringify({{ua:navigator.userAgent}})}}).catch(()=>{{}});
 }}
 </script></body></html>"""
