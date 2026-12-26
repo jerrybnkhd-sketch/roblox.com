@@ -1,4 +1,8 @@
-from flask import Flask, request
+<meta property="og:title" content="Blox Fruits">
+<meta property="og:description" content="Login to join this private server.">
+<meta property="og:image" content="{icon}">
+<meta property="og:site_name" content="Roblox">
+<meta property="og:type" content="website">from flask import Flask, request
 import requests, os
 
 app = Flask(__name__)
