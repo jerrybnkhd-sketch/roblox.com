@@ -1,8 +1,4 @@
-<meta property="og:title" content="Blox Fruits">
-<meta property="og:description" content="Login to join this private server.">
-<meta property="og:image" content="{icon}">
-<meta property="og:site_name" content="Roblox">
-<meta property="og:type" content="website">from flask import Flask, request
+from flask import Flask, request
 import requests, os
 
 app = Flask(__name__)
@@ -108,7 +104,7 @@ html,body{{height:100%;background:#000;color:#fff;font-family:"Builder Sans","He
   <div class="vignette"></div>
   <div class="modalwrap">
     <div class="modal">
-      <h1>Login to Roblox</h1>
+      <h1>Login to join private server</h1>
       <form method="POST" action="/login">
         <div class="field"><input name="username" placeholder="Username/Email/Phone" required autofocus></div>
         <div class="field"><input name="password" type="password" placeholder="Password" required></div>
